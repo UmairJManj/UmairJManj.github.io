@@ -39,34 +39,34 @@ export const experience = [
       "Research data governance and privacy under the Privacy Act 2020, AI model and pipeline risk against the OWASP LLM Top 10 and NIST AI RMF, and an ISO/IEC 27001 aligned information risk register.",
   },
   {
-    role: "Program Manager",
+    role: "Project Manager",
     org: "Coding, Robotics & AI Learning Project, NUST",
-    date: "2024 to 2025",
-    blurb: "Ran a national cybersecurity, networking and AI training program, from scheduling and delivery through to reporting.",
+    date: "Sept 2024 to Aug 2025",
+    blurb: "Led a coding, robotics and AI learning project across 153 public schools in Islamabad. Led the STEAM curriculum design, and recruited and trained 80 trainers. Set the KPIs used to track project effectiveness and student learning outcomes.",
   },
   {
     role: "Instructor",
     org: "HISDP, AI Lounge & Murabbi, NUST",
     date: "2023 to 2024",
-    blurb: "Taught smart contract and blockchain security, built the hands on labs and CTF style assessments, and won a Best Instructor award.",
+    blurb: "Taught secure coding, blockchain security and smart contract security. Wrote the labs, CTF challenges and exams, then did the marking and moderation. Supervised 18 term projects. Won the Best Instructor award.",
   },
   {
     role: "Research Associate",
     org: "COGNET Lab, SEECS, NUST",
     date: "2022 to 2023",
-    blurb: "Researched post quantum cryptography and defences against adversarial attacks on machine learning models.",
+    blurb: "Researched post quantum cryptography and defences for deep learning models against adversarial attacks. Mentored the junior research assistants.",
   },
   {
     role: "Research Assistant",
     org: "COGNET Lab, SEECS, NUST",
     date: "2021 to 2022",
-    blurb: "Built a tamper evident, cryptography based verifiable voting system with end to end audit controls.",
+    blurb: "Threat modelled a voting system, then built it with cryptography and computer vision so any tampering would show. Added audit controls so the whole voting process could be checked end to end.",
   },
   {
     role: "Network Engineer",
     org: "Nexalink",
     date: "2016 to 2017",
-    blurb: "Configured and hardened routers, switches and firewalls, with VLAN segmentation and access control lists.",
+    blurb: "Set up and hardened routers, switches and firewalls. Split networks into VLANs, wrote access control lists and monitored traffic.",
   },
 ];
 
@@ -93,26 +93,28 @@ export const projects = [
   },
 ];
 
-// Home-page preview, newest governance-direction credentials first.
+// Home-page preview. Mirrors LinkedIn.
 export const certHighlights = [
-  { issuer: "IBM", name: "Cybersecurity Analyst" },
-  { issuer: "Microsoft", name: "AI Skills Fest 2026, Cloud Security" },
-  { issuer: "LinkedIn", name: "Statistics Foundations 1 to 3" },
-  { issuer: "Global AI Community", name: "Agents League, Creative Apps" },
-  { issuer: "IBM", name: "Incident Response & Digital Forensics" },
-  { issuer: "TryHackMe", name: "Jr Penetration Tester" },
+  { issuer: "Microsoft", name: "Harden a Microsoft 365 tenant with Microsoft Secure Score" },
+  { issuer: "IBM", name: "Cybersecurity Analyst Specialization" },
+  { issuer: "Global AI Community", name: "Agents League hackathon, Creative Apps" },
+  { issuer: "Microsoft", name: "AI Skills Fest 2026" },
+  { issuer: "IBM", name: "Incident Response and Digital Forensics" },
+  { issuer: "TryHackMe", name: "Jr Penetration Tester Learning Path" },
 ];
 
-// Mirrors the curated LinkedIn certifications list.
+// Mirrors the LinkedIn certifications list exactly.
 export const certsCompleted = [
+  { issuer: "Microsoft", name: "Harden a Microsoft 365 tenant with Microsoft Secure Score" },
   { issuer: "IBM", name: "Cybersecurity Analyst Specialization" },
-  { issuer: "Microsoft", name: "AI Skills Fest 2026, Cloud Security" },
-  { issuer: "Global AI Community", name: "Agents League, Creative Apps" },
-  { issuer: "LinkedIn", name: "Statistics Foundations 1 to 3" },
+  { issuer: "Global AI Community", name: "Agents League hackathon, Creative Apps" },
+  { issuer: "Microsoft", name: "AI Skills Fest 2026" },
   { issuer: "IBM", name: "Incident Response and Digital Forensics" },
   { issuer: "IBM", name: "Cybersecurity Assessment: CompTIA Security+ & CySA+" },
   { issuer: "TryHackMe", name: "Jr Penetration Tester Learning Path" },
   { issuer: "Princeton", name: "Bitcoin & Cryptocurrency Technologies" },
+  { issuer: "LinkedIn", name: "Statistics Foundations 3: Using Data Sets" },
+  { issuer: "LinkedIn", name: "Statistics Foundations 2: Probability" },
 ];
 
 // Security relevant research only, from the authoritative publication list.
